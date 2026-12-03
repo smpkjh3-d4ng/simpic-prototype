@@ -341,7 +341,7 @@ UI 역할색 14개와 카테고리 색 10개, 모두 24개입니다. 이 밖의 
 - **Disabled (#C8C8CE):** 비활성 버튼 바탕과 비활성 글자.
 - **Success (#30C458):** 지금 화면에서는 쓰지 않는 예비 색입니다. 토글이 켜진 상태는 앱 전체(앨범 만들기·친구 초대·앨범 설정·설정·사진 화면 시트)에서 Primary로 통일합니다. 꺼진 토글은 Outline 바탕. 손잡이는 Neutral + `shadow-sm`. (Figma `Semantic` › `colors/success` → `Primitive` › `color/green/400`)
 - **Danger (#D12F38):** 되돌릴 수 없는 위험 동작(지우기·끊기·나가기·비우기)의 글자와 아이콘. 설정 화면의 확인 시트·확인 창 위험 동작 버튼('계정 지우기', 'N장 지우기', '비우기')은 Danger 바탕 + 흰 글자로 씁니다(비활성 '비우기'는 Danger 40%). 앨범·그룹·친구 화면의 가운데 확인 창 실행 버튼은 Danger가 아닌 Primary(검정)입니다(아래 '확인 창' 참고). 흰 바탕 5.03:1, 흰 글자 5.03:1. 예전 값 #E4444C(4.02:1)는 접근성 점검에서 더 진하게 바꿨습니다. (Figma `Semantic` › `colors/danger` → `Primitive` › `color/red/500`, Figma 값은 아직 #E4444C)
-- **누른 상태(Pressed):** 주요 버튼(검정)은 `primary-pressed`, 그 밖의 밝은 버튼·칩(Surface·Translucent·Surface Raised)은 바탕을 `border`로 바꿉니다. 로딩 상태는 바탕을 그대로 두고 점 3개(불투명도 50%)를 보여 줍니다.
+- **누른 상태(Pressed):** 주요 버튼(검정)은 `primary-pressed`, 그 밖의 밝은 버튼·칩(Surface·Translucent·Surface Raised)은 바탕을 `border`로 바꿉니다. 처리 중인 버튼은 바탕과 문구를 유지하고 중복 입력만 막아요. 버튼 안에는 대기 모션을 넣지 않아요. 화면 전체 로딩에는 기존 좋아요 꽃 모션과 작업에 맞는 현재형 안내를 사용해요.
 
 오류 표시가 필요한 화면은 Danger를 씁니다.
 
